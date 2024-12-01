@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <title>Contact Us — Rapid Ride</title>
     <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <script src="bootstrap.bundle.js"></script>
     <style>
         #contact {
@@ -62,8 +63,8 @@
                     </li>
                 </ul>
                 <div class="d-flex ms-auto">
-                    <a class="btn btn-primary mt-1 px-4" href=""> Book Now <img class="ms-2" src="Vector.png"
-                            alt=""></a>
+                    <a class="btn btn-primary mt-1 px-4" href="booking.html" aria-label="Book a car now"> Book Now <img class="ms-2" src="Vector.png"
+                            alt="arrow icon"></a>
                 </div>
             </div>
 
@@ -85,27 +86,31 @@
                     <div class="shadow qwe">
                         <div class="s p-5">
                             <h2 class="fs-5 fw-bold mb-3">Select a Topic</h2>
+                            <input type="hidden" id="selected-topic" name="topic" value="">
                             <div class="b gap-sm-3">
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Signing in</button>
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Booking issue</button>
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Report a correction</button>
-                            </div>
-                            <div class="b  gap-md-3 mt-3">
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Booking issue</button>
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Work with us</button>
-                                <button type="button" class="btn fw-semibold shadow rounded-4 px-3 mb-2">Signing in</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Signing in</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Booking issue</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Report a correction</button>
                             </div>
                             <div class="b gap-md-3 mt-3">
-                                <button class="btn fw-semibold shadow rounded-4 px-3 mb-2">Work with us</button>
-                                <button class="btn fw-semibold shadow rounded-4 px-3 mb-2">Need Sonething Else</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Payment issue</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Work with us</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Account help</button>
                             </div>
-                            <form action="" class="d-flex flex-column">
+                            <div class="b gap-md-3 mt-3">
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Work with us</button>
+                                <button type="button" class="topic-btn btn btn-outline-secondary fw-semibold shadow rounded-4 px-3 mb-2">Need Something Else</button>
+                            </div>
+                            <form id="contactHelpForm" novalidate class="d-flex flex-column needs-validation">
                                 <h2 class="mt-5 fs-5 fw-bold mb-4">Or Tell us what you need help with:</h2>
-                                <input class="rounded-2 py-2 ps-2" type="text" placeholder="Your Name *">
+                                <input class="rounded-2 py-2 ps-2 mb-3" type="text" name="helpName" placeholder="Your Name *" required aria-label="Your name">
+                                <div class="invalid-feedback">Please enter your name.</div>
+                                <textarea class="rounded-2 py-2 ps-2" name="helpMessage" rows="3" placeholder="Describe your issue *" required aria-label="Your message"></textarea>
+                                <div class="invalid-feedback">Please describe your issue.</div>
+                                <div class="b mt-4">
+                                    <button type="submit" class="btn text-primary border-primary py-1 px-4">Get Help</button>
+                                </div>
                             </form>
-                            <div class="b mt-5">
-                                <button class="btn text-primary border-primary py-1 px-4">Get Help</button>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -172,24 +177,27 @@
                         tellus ipsum nunc dictum sed.
                         Nunc nam neque aliquam quis purus.</p>
                     <p class="text-light fw-semibold">Subscribe to our Newsletter</p>
-                    <input style="border: none;" class="fott rounded-2 py-1" type="email"
-                        placeholder="Your Email Address">
+                    <form class="newsletter-form d-flex gap-1">
+                        <input style="border: none;" class="fott rounded-2 py-1 flex-grow-1" type="email"
+                            placeholder="Your Email Address" aria-label="Newsletter email" required>
+                        <button type="submit" class="btn btn-light btn-sm">Go</button>
+                    </form>
                 </div>
                 <div class="col-lg-3">
                     <div class="footer-menu offset-md-2">
                         <h5 class="text-light fw-semibold mt-5  mb-4">Quick Links</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Home</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="rapid2.html">Home</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">About us</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="about.html">About us</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Blogs</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="blogs1.html">Blogs</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Contact us</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="contact.html">Contact us</a>
                             </li>
                         </ul>
                     </div>
@@ -199,18 +207,16 @@
                         <h5 class="text-light fw-semibold mt-5 mb-4">Information</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Rentals</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="rentals1.html">Rentals</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Booking
-                                    Form</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="booking.html">Booking Form</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Booking
-                                    Detail</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="booking.html">Booking Detail</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Brand</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="about.html">Brand</a>
                             </li>
                         </ul>
                     </div>
@@ -220,16 +226,16 @@
                         <h5 class="text-light fw-semibold mt-5 mb-4">Contact Info</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/Vector (1).png" alt="">+923356620397</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="tel:+923356620397"><img
+                                        class="me-2" src="Footer/Vector (1).png" alt="phone icon">+923356620397</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/uil-map-marker.png" alt="">Main Street, New Jersy</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="#"><img
+                                        class="me-2" src="Footer/uil-map-marker.png" alt="location icon">Main Street, New Jersey</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/uil-envelope.png" alt="">awais@javaidgmail.com</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="mailto:awais@javaid.com"><img
+                                        class="me-2" src="Footer/uil-envelope.png" alt="email icon">awais@javaid.com</a>
                             </li>
 
                         </ul>
@@ -264,6 +270,8 @@
         </div>
     </div>
 
+    <div id="toast-container"></div>
+    <script src="assets/js/main.js"></script>
 </body>
 
 </html>

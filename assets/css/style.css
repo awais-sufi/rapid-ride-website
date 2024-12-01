@@ -1,0 +1,150 @@
+/* =============================================
+   RapidRide — Custom Styles
+   File: assets/css/style.css
+   ============================================= */
+
+/* ---- Smooth Scroll ---- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---- Body ---- */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---- Navbar ---- */
+.navbar-nav .nav-link {
+  transition: color 0.2s;
+}
+.navbar-nav li a:hover {
+  color: rgb(45, 116, 186) !important;
+  text-decoration: underline;
+}
+li a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Footer ---- */
+.ft {
+  background-color: rgb(45, 116, 186);
+}
+.fott {
+  background-repeat: no-repeat;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* ---- Shared Page Components ---- */
+#about {
+  padding: 50px 0;
+}
+.fn {
+  font-size: 13px;
+}
+.top {
+  margin-top: 40px;
+}
+
+/* ---- Contact Page ---- */
+#contact {
+  padding: 50px 0;
+}
+.f {
+  font-size: 11px;
+}
+.qwe {
+  position: relative;
+  margin-top: -40px;
+  z-index: 1;
+  background-color: white;
+}
+
+/* ---- Topic Buttons (Contact page) ---- */
+.topic-btn.active-topic {
+  background-color: rgb(45, 116, 186) !important;
+  color: #fff !important;
+  border-color: rgb(45, 116, 186) !important;
+}
+
+/* ---- Blog / Rentals Filter Buttons ---- */
+.filter-btn.active-filter {
+  background-color: rgb(45, 116, 186) !important;
+  color: #fff !important;
+  border-color: rgb(45, 116, 186) !important;
+}
+
+/* ---- Blog Cards ---- */
+.card {
+  border: none;
+}
+.card-text1 {
+  font-size: 13px;
+}
+
+/* ---- Booking page header ---- */
+#boo {
+  padding: 50px 0;
+}
+
+/* ---- Car Card hover animation ---- */
+.car-card {
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.car-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ---- Animated Counter ---- */
+.counter-value {
+  display: inline-block;
+}
+
+/* ---- Toast container ---- */
+#toast-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 9999;
+}
+
+/* ---- Responsive ---- */
+@media screen and (max-width: 769px) {
+  .center {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #location {
+    margin: 20px 10px;
+  }
+}
+@media screen and (min-width: 765px) and (max-width: 1400px) {
+  .center {
+    margin-top: 80px;
+  }
+  .na {
+    float: right;
+    margin-top: 90px;
+  }
+}
+
+/* ---- Newsletter input inside footer (no image bg, plain styled) ---- */
+.newsletter-form input[type="email"] {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.375rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 13px;
+}
+.newsletter-form input[type="email"]::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.newsletter-form input.is-invalid {
+  border-color: #dc3545;
+}

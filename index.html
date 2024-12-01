@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Ride — Seamless Car Rentals</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="bootstrap.bundle.js" defer></script>
+    <style>
+        .ft { background-color: rgb(45, 116, 186); }
+        .fn { font-size: 13px; }
+        @media screen and (min-width:769px) and (max-width:1400px) { .na { float:right; margin-top:90px; } }
+        @media screen and (max-width:769px) { .center { display:flex; justify-content:center; align-items:center; } }
+        @media screen and (min-width:765px) and (max-width:1400px) { .center { margin-top:80px; } }
+    </style>
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary fs-4" href="index.html">
+                Rapid<span class="text-dark">Ride</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav list-unstyled ms-auto gap-md-2">
+                    <li class="nav-item"><a class="nav-link active text-primary" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/rentals.html">Rentals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/blogs.html">Blogs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact Us</a></li>
+                </ul>
+                <div class="d-flex ms-auto">
+                    <a class="btn btn-primary mt-1 px-4" href="pages/booking.html" aria-label="Book a car now">
+                        Book Now <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO CAROUSEL ===== -->
+    <div id="heroCarousel" class="carousel carousel-dark slide" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="112-page0001.jpg" class="d-block w-100" style="max-height:560px;object-fit:cover;" alt="RapidRide hero banner">
+                <div class="carousel-caption d-none d-md-block">
+                    <div class="row w-100">
+                        <div class="col-5 mt-5">
+                            <h2 class="display-6 fw-semibold">Seamless Travel with Fast
+                                <span class="text-primary">RapidRide</span> Car Rentals.</h2>
+                            <p style="font-size:13px;" class="mt-3">Lorem ipsum dolor sit amet consectetur. Ut porttitor
+                                proin id sem lacus volutpat. Bibendum metus.</p>
+                            <a class="btn btn-primary px-4 mt-4" href="pages/rentals.html">
+                                View All Cars <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                            <a class="btn px-4 border border-primary mt-4 ms-2" href="pages/contact.html">
+                                Contact Us <i class="bi bi-telephone ms-1"></i>
+                            </a>
+                        </div>
+                        <div class="col-7 ms-auto">
+                            <img class="img-fluid" src="Frame 309 (1).png" alt="Featured premium car">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="112-page0001.jpg" class="d-block w-100" style="max-height:560px;object-fit:cover;" alt="RapidRide fleet">
+                <div class="carousel-caption d-none d-md-block">
+                    <div class="text-center">
+                        <h2 class="display-6 fw-semibold">Seamless Travel with Fast <br>
+                            <span class="text-primary">RapidRide</span> Car Rentals.</h2>
+                        <a class="btn btn-primary px-4 mt-4" href="pages/rentals.html">
+                            View All Cars <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                        <a class="btn px-4 border border-primary mt-4 ms-2" href="pages/contact.html">
+                            Contact Us <i class="bi bi-telephone ms-1"></i>
+                        </a>
+                    </div>
+                    <div class="mx-auto mt-5">
+                        <img class="img-fluid" src="2.png" alt="Premium car model">
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="112-page0001.jpg" class="d-block w-100" style="max-height:560px;object-fit:cover;" alt="RapidRide offer">
+                <div class="carousel-caption d-none d-md-block">
+                    <div class="row pb-5">
+                        <div class="col-5 mt-5">
+                            <h2 class="display-6 fw-semibold">Seamless Travel with Fast
+                                <span class="text-primary">RapidRide</span> Car Rentals.</h2>
+                            <p style="font-size:13px;" class="mt-3">Lorem ipsum dolor sit amet consectetur. Ut porttitor
+                                proin id sem lacus volutpat. Bibendum metus.</p>
+                            <a class="btn btn-primary px-4 mt-2" href="pages/rentals.html">
+                                View All Cars <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                        <div class="col-7 ms-auto">
+                            <img class="img-fluid" src="car photo with circle.png" alt="Car in circle frame">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- ===== STATS ===== -->
+    <section id="info">
+        <div class="container">
+            <div class="row mt-2 g-md-3">
+                <div class="col-md-4">
+                    <div class="rounded-4 p-3 my-2" style="background-color:rgb(236,243,249);">
+                        <div class="d-flex align-items-center">
+                            <div class="text ps-3 w-100">
+                                <p class="display-6 text-center mb-1 fw-semibold" style="font-size:35px;">
+                                    <span class="counter-value" data-count="3" data-suffix="+ Years">3+ Years</span>
+                                </p>
+                                <p class="text-center m-0 mt-3" style="font-size:14px;">Lorem ipsum dolor sit amet
+                                    consectetur. Velit amet quam tristique aliquet urna proin nam pellentesque risus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="rounded-4 p-3 my-2" style="background-color:rgb(45,116,186);">
+                        <div class="d-flex align-items-center">
+                            <div class="text ps-3 w-100">
+                                <p class="display-6 mb-1 text-center fw-semibold text-light" style="font-size:35px;">
+                                    <span class="counter-value" data-count="100" data-suffix="+ Cars">100+ Cars</span>
+                                </p>
+                                <p class="m-0 mt-3 text-center text-light" style="font-size:14px;">Lorem ipsum dolor sit
+                                    amet consectetur. Velit amet quam tristique aliquet urna proin nam pellentesque risus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="rounded-4 p-3 my-2" style="background-color:rgb(236,243,249);">
+                        <div class="d-flex align-items-center">
+                            <div class="text ps-3 w-100">
+                                <p class="display-6 text-center mb-1 fw-semibold" style="font-size:35px;">
+                                    <span class="counter-value" data-count="1500" data-suffix="+ Customers">1500+ Customers</span>
+                                </p>
+                                <p class="m-0 mt-3 text-center" style="font-size:14px;">Lorem ipsum dolor sit amet
+                                    consectetur. Velit amet quam tristique aliquet urna proin nam pellentesque risus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TOP PICKS 1 ===== -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1 class="mt-5">Top Pick Vehicles This Month</h1>
+                <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Ut porttitor proin id sem lacus volutpat.</p>
+            </div>
+            <div class="col-md-4 mn m-0">
+                <div class="center">
+                    <a href="pages/rentals.html" class="na btn btn-primary px-4">
+                        See All Cars <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section id="card">
+        <div class="container">
+            <div class="row gap-2 mt-4">
+                <!-- Card 1 -->
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Audi+A6" class="card-img-top" alt="Audi A6">
+                    <div class="card-body">
+                        <h5 class="card-title">Audi A6</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.8</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">4</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$69/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Tesla+Model+X" class="card-img-top" alt="Tesla Model X">
+                    <div class="card-body">
+                        <h5 class="card-title">Tesla Model X</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.9</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$89/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Chevrolet" class="card-img-top" alt="Chevrolet">
+                    <div class="card-body">
+                        <h5 class="card-title">Chevrolet</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.6</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$59/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Toyota+Camry" class="card-img-top" alt="Toyota Camry">
+                    <div class="card-body">
+                        <h5 class="card-title">Toyota Camry</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.7</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$55/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GATEWAY ===== -->
+    <div class="container" style="margin-top:44px;">
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <img class="img-fluid mx-auto d-block rounded-3"
+                    src="https://picsum.photos/500/380?random=10"
+                    alt="Gateway to seamless adventures">
+            </div>
+            <div class="col-md-6">
+                <h2>Your Gateway to Seamless Adventures</h2>
+                <p style="font-size:12px;">Embark on your journey with ease and flexibility through RapidRide, your
+                    premier destination for rental cars. Whether you're planning a cross-country road trip, a weekend
+                    getaway, or simply need a reliable ride for your daily commute, RapidRide has you covered.</p>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-airplane-fill text-primary mt-1 me-3 fs-5" aria-hidden="true"></i>
+                            <div>
+                                <h6 class="fw-bold mb-1">Airport pick-ups</h6>
+                                <p style="font-size:12px;" class="m-0">Embark on your journey with ease through RapidRide.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-building text-primary mt-1 me-3 fs-5" aria-hidden="true"></i>
+                            <div>
+                                <h6 class="fw-bold mb-1">City transfers</h6>
+                                <p style="font-size:12px;" class="m-0">Embark on your journey with ease through RapidRide.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-map text-primary mt-1 me-3 fs-5" aria-hidden="true"></i>
+                            <div>
+                                <h6 class="fw-bold mb-1">Long distance drives</h6>
+                                <p style="font-size:12px;" class="m-0">Embark on your journey with ease through RapidRide.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-briefcase text-primary mt-1 me-3 fs-5" aria-hidden="true"></i>
+                            <div>
+                                <h6 class="fw-bold mb-1">Corporate rentals</h6>
+                                <p style="font-size:12px;" class="m-0">Embark on your journey with ease through RapidRide.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="pages/about.html" class="btn btn-primary px-4 py-2 mb-4">
+                    About Us <i class="bi bi-person ms-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FEATURED VEHICLES ===== -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1 class="mt-5">Featured Vehicles</h1>
+                <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Ut porttitor proin id sem.</p>
+            </div>
+            <div class="col-md-4 mn m-0">
+                <div class="center">
+                    <a href="pages/rentals.html" class="na btn btn-primary px-4">
+                        See All Cars <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section id="card-2">
+        <div class="container">
+            <div class="row gap-2 mt-4">
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=BMW+5+Series" class="card-img-top" alt="BMW 5 Series">
+                    <div class="card-body">
+                        <h5 class="card-title">BMW 5 Series</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.9</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$99/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Mercedes+C" class="card-img-top" alt="Mercedes C-Class">
+                    <div class="card-body">
+                        <h5 class="card-title">Mercedes C-Class</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.8</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$109/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Hyundai+Sonata" class="card-img-top" alt="Hyundai Sonata">
+                    <div class="card-body">
+                        <h5 class="card-title">Hyundai Sonata</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.5</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$49/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="car-card mx-auto card rounded-3 p-0" style="width:17rem;background-color:rgb(217,230,241);border:none;">
+                    <img src="https://placehold.co/270x180/ECF5FB/2D74BA?text=Honda+Accord" class="card-img-top" alt="Honda Accord">
+                    <div class="card-body">
+                        <h5 class="card-title">Honda Accord</h5>
+                        <small class="text-body-secondary">Available</small>
+                        <div class="d-flex mt-1 align-items-center">
+                            <i class="bi bi-star-fill text-warning me-1"></i><p class="fs-5 m-0">4.6</p>
+                            <i class="bi bi-people-fill ms-3 me-1 text-secondary"></i><p class="fs-5 m-0">5</p>
+                        </div>
+                        <small>Start From</small>
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-dark mt-1 mb-0">$45/Hours</h5>
+                            <a href="pages/booking.html" class="btn btn-primary px-4 ms-auto">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CATEGORY CARDS ===== -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1 class="mt-5">Browse By Category</h1>
+                <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Ut porttitor proin id sem lacus volutpat.</p>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">Electric <i class="bi bi-lightning-charge-fill ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=Electric+Cars" alt="Electric car category">
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">SUV <i class="bi bi-car-front-fill ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=SUV" alt="SUV category">
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">Sedan <i class="bi bi-car-front ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=Sedan" alt="Sedan category">
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">Luxury <i class="bi bi-gem ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=Luxury" alt="Luxury category">
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">Compact <i class="bi bi-layout-sidebar ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=Compact" alt="Compact category">
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-4 mt-3">
+                <a href="pages/rentals.html" class="text-decoration-none">
+                    <div class="bg-primary rounded-3 py-3 px-2">
+                        <p class="fs-5 text-light ps-1">Minivan <i class="bi bi-truck ms-1"></i></p>
+                        <img class="img-fluid rounded-2" src="https://placehold.co/270x160/1a5f9e/ffffff?text=Minivan" alt="Minivan category">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PARTNERS ===== -->
+    <section id="partners" style="background-color:rgb(217,230,241);padding-bottom:3rem;" class="mt-5">
+        <div class="container">
+            <h4 class="text-center pt-5 fw-semibold text-secondary">Trusted Partners</h4>
+            <div class="row mt-3 justify-content-center align-items-center">
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=Audi" alt="Audi partner">
+                </div>
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=BMW" alt="BMW partner">
+                </div>
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=Tesla" alt="Tesla partner">
+                </div>
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=Toyota" alt="Toyota partner">
+                </div>
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=Mercedes" alt="Mercedes partner">
+                </div>
+                <div class="col-md-2 mt-4 d-flex justify-content-center">
+                    <img class="img-fluid" width="100" height="50" src="https://placehold.co/100x50/D9E6F1/2D74BA?text=Honda" alt="Honda partner">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1 class="mt-5">What Our Customers Say</h1>
+                <p style="font-size:12px;">Massa urna quis aliquet vel condimentum. Adipiscing adipiscing volutpat sem non.</p>
+            </div>
+            <div class="col-md-4 mn m-0">
+                <div class="center">
+                    <ul class="pagination justify-content-end align-items-center">
+                        <li class="page-item">
+                            <a class="page-link" href="#" aria-label="Previous"><i class="bi bi-chevron-left"></i></a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link bg-primary text-white ms-2" href="#" aria-label="Next"><i class="bi bi-chevron-right"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-3 mt-5">
+                <img class="img-fluid mx-auto d-block rounded-circle" width="80" height="80" src="https://picsum.photos/80/80?random=21" alt="Maxine Robert">
+                <div class="rounded-4 mt-1 p-1" style="background-color:rgb(217,230,241);">
+                    <div class="text-center px-4 mt-4">
+                        <i class="bi bi-quote display-6 text-primary"></i>
+                        <p class="fw-semibold mt-1 m-0">Maxine Robert</p>
+                    </div>
+                    <div class="text-center mt-1 mb-4 px-3">
+                        <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Sagittis quis vitae malesuada orci nulla mauris tristique.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mt-5">
+                <img class="img-fluid mx-auto d-block rounded-circle" width="80" height="80" src="https://picsum.photos/80/80?random=22" alt="James Wilson">
+                <div class="rounded-4 mt-1 p-1" style="background-color:rgb(217,230,241);">
+                    <div class="text-center px-4 mt-4">
+                        <i class="bi bi-quote display-6 text-primary"></i>
+                        <p class="fw-semibold mt-1 m-0">James Wilson</p>
+                    </div>
+                    <div class="text-center mt-1 mb-4 px-3">
+                        <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Sagittis quis vitae malesuada orci nulla mauris tristique.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mt-5">
+                <img class="img-fluid mx-auto d-block rounded-circle" width="80" height="80" src="https://picsum.photos/80/80?random=23" alt="Sarah Chen">
+                <div class="rounded-4 mt-1 p-1" style="background-color:rgb(217,230,241);">
+                    <div class="text-center px-4 mt-4">
+                        <i class="bi bi-quote display-6 text-primary"></i>
+                        <p class="fw-semibold mt-1 m-0">Sarah Chen</p>
+                    </div>
+                    <div class="text-center mt-1 mb-4 px-3">
+                        <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Sagittis quis vitae malesuada orci nulla mauris tristique.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mt-5">
+                <img class="img-fluid mx-auto d-block rounded-circle" width="80" height="80" src="https://picsum.photos/80/80?random=24" alt="David Kim">
+                <div class="rounded-4 mt-1 p-1" style="background-color:rgb(217,230,241);">
+                    <div class="text-center px-4 mt-4">
+                        <i class="bi bi-quote display-6 text-primary"></i>
+                        <p class="fw-semibold mt-1 m-0">David Kim</p>
+                    </div>
+                    <div class="text-center mt-1 mb-4 px-3">
+                        <p style="font-size:12px;">Lorem ipsum dolor sit amet consectetur. Sagittis quis vitae malesuada orci nulla mauris tristique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== LATEST BLOGS ===== -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1 class="mt-5">Latest From Our Blog</h1>
+                <p style="font-size:12px;">Massa urna quis aliquet vel condimentum. Adipiscing adipiscing volutpat sem non.</p>
+            </div>
+            <div class="col-md-4 mn m-0">
+                <div class="center">
+                    <a href="pages/blogs.html" class="na btn btn-primary px-4">
+                        See All Blogs <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row mt-2 mb-5 g-3">
+            <div class="col-md-3">
+                <div class="card" style="border:none;">
+                    <img src="https://picsum.photos/350/220?random=31" class="card-img-top" alt="Blog: Rental Market">
+                    <div class="card-body p-0 mt-2">
+                        <small class="text-body-secondary">April 7, 2024</small>
+                        <h5 class="card-title fw-bold mt-2">Navigating the Rental Market: Essential Dos and Don'ts</h5>
+                        <p style="font-size:12px;" class="text-body-secondary">Lorem ipsum dolor sit amet consectetur. Ac nisl lacus fermentum sollicitudin nascetur ipsum.</p>
+                        <a href="pages/blogs.html" class="btn btn-outline-primary px-4">See Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card" style="border:none;">
+                    <img src="https://picsum.photos/350/220?random=32" class="card-img-top" alt="Blog: Road Trips">
+                    <div class="card-body p-0 mt-2">
+                        <small class="text-body-secondary">April 7, 2024</small>
+                        <h5 class="card-title fw-bold mt-2">Top 10 Road Trip Destinations for 2024</h5>
+                        <p style="font-size:12px;" class="text-body-secondary">Lorem ipsum dolor sit amet consectetur. Ac nisl lacus fermentum sollicitudin nascetur ipsum.</p>
+                        <a href="pages/blogs.html" class="btn btn-outline-primary px-4">See Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card" style="border:none;">
+                    <img src="https://picsum.photos/350/220?random=33" class="card-img-top" alt="Blog: Choose Right Car">
+                    <div class="card-body p-0 mt-2">
+                        <small class="text-body-secondary">April 7, 2024</small>
+                        <h5 class="card-title fw-bold mt-2">How to Choose the Right Rental Car</h5>
+                        <p style="font-size:12px;" class="text-body-secondary">Lorem ipsum dolor sit amet consectetur. Ac nisl lacus fermentum sollicitudin nascetur ipsum.</p>
+                        <a href="pages/blogs.html" class="btn btn-outline-primary px-4">See Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card" style="border:none;">
+                    <img src="https://picsum.photos/350/220?random=34" class="card-img-top" alt="Blog: Electric Vehicles">
+                    <div class="card-body p-0 mt-2">
+                        <small class="text-body-secondary">April 7, 2024</small>
+                        <h5 class="card-title fw-bold mt-2">Electric Vehicles: The Future of Car Rentals</h5>
+                        <p style="font-size:12px;" class="text-body-secondary">Lorem ipsum dolor sit amet consectetur. Ac nisl lacus fermentum sollicitudin nascetur ipsum.</p>
+                        <a href="pages/blogs.html" class="btn btn-outline-primary px-4">See Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== MINI BOOKING FORM ===== -->
+    <section id="booking-home">
+        <div style="background-color:rgb(217,230,241);padding-bottom:60px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div style="margin-top:60px;">
+                            <img class="img-fluid rounded-3"
+                                src="https://picsum.photos/480/350?random=40"
+                                alt="Car booking illustration">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="text-center mt-5">
+                            <h2>Book a Car</h2>
+                            <p class="fn">Lorem ipsum dolor sit amet consectetur. Velit amet quam tristique aliquet urna proin nam pellentesque risus.</p>
+                        </div>
+                        <form id="bookingForm" novalidate class="d-flex flex-column needs-validation">
+                            <input style="border:none;" class="mt-3 rounded-2 py-2 ps-2" type="text"
+                                name="fullName" placeholder="Name *" required aria-label="Full name">
+                            <div class="invalid-feedback">Please enter your name.</div>
+                            <input style="border:none;" class="mt-3 rounded-2 py-2 ps-2" type="tel"
+                                name="phone" placeholder="Phone Number *" required aria-label="Phone number">
+                            <div class="invalid-feedback">Please enter your phone number.</div>
+                            <input style="border:none;" class="mt-3 rounded-2 py-2 ps-2" type="email"
+                                name="email" placeholder="Email *" required aria-label="Email address">
+                            <div class="invalid-feedback">Please enter a valid email.</div>
+                            <input style="border:none;" class="mt-3 rounded-2 py-2 ps-2" type="text"
+                                name="carChoice" placeholder="Choose Your Car" aria-label="Car choice">
+                            <div class="row mt-3">
+                                <div class="col">
+                                    <input type="text" class="form-control" placeholder="Pick-up Location"
+                                        name="pickupLocation" required aria-label="Pick-up location">
+                                    <div class="invalid-feedback">Required.</div>
+                                </div>
+                                <div class="col">
+                                    <input type="text" class="form-control" placeholder="Drop-off Location"
+                                        name="dropoffLocation" required aria-label="Drop-off location">
+                                    <div class="invalid-feedback">Required.</div>
+                                </div>
+                            </div>
+                            <div class="row mt-3">
+                                <div class="col">
+                                    <input type="date" class="form-control" name="pickupDate"
+                                        required aria-label="Pick-up date">
+                                    <div class="invalid-feedback">Select a pick-up date.</div>
+                                </div>
+                                <div class="col">
+                                    <input type="date" class="form-control" name="dropoffDate"
+                                        required aria-label="Drop-off date">
+                                    <div class="invalid-feedback">Select a drop-off date.</div>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary mt-4 px-5">Submit a Request</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="ft">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mt-5">
+                    <p class="fw-bold text-white fs-4 mb-1"><i class="bi bi-car-front-fill me-2"></i>RapidRide</p>
+                    <p class="text-light mt-3 fn">Lorem ipsum dolor sit amet consectetur. Tellus varius senectus quis
+                        tellus ipsum nunc dictum sed. Nunc nam neque aliquam quis purus.</p>
+                    <p class="text-light fw-semibold">Subscribe to our Newsletter</p>
+                    <form class="newsletter-form d-flex gap-1">
+                        <input class="rounded-2 py-1 flex-grow-1" type="email"
+                            placeholder="Your Email Address" aria-label="Newsletter email" required>
+                        <button type="submit" class="btn btn-light btn-sm">Go</button>
+                    </form>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-menu offset-lg-3">
+                        <h5 class="text-light fw-semibold mt-5 mb-4">Quick Links</h5>
+                        <ul class="menu-list list-unstyled text-light">
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="index.html">Home</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/about.html">About us</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/blogs.html">Blogs</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/contact.html">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-menu">
+                        <h5 class="text-light fw-semibold mt-5 mb-4">Information</h5>
+                        <ul class="menu-list list-unstyled text-light">
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/rentals.html">Rentals</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/booking.html">Booking Form</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/booking.html">Booking Detail</a></li>
+                            <li class="menu-item mb-2"><a class="footer-link text-reset" style="text-decoration:none;" href="pages/about.html">Brand</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="footer-menu">
+                        <h5 class="text-light fw-semibold mt-5 mb-4">Contact Info</h5>
+                        <ul class="menu-list list-unstyled text-light">
+                            <li class="menu-item mb-2">
+                                <a class="footer-link text-reset" style="text-decoration:none;" href="tel:+923356620397">
+                                    <i class="bi bi-telephone-fill me-2"></i>+923356620397
+                                </a>
+                            </li>
+                            <li class="menu-item mb-2">
+                                <a class="footer-link text-reset" style="text-decoration:none;" href="#">
+                                    <i class="bi bi-geo-alt-fill me-2"></i>Main Street, New Jersey
+                                </a>
+                            </li>
+                            <li class="menu-item mb-2">
+                                <a class="footer-link text-reset" style="text-decoration:none;" href="mailto:info@rapidride.com">
+                                    <i class="bi bi-envelope-fill me-2"></i>info@rapidride.com
+                                </a>
+                            </li>
+                        </ul>
+                        <h5 class="text-light fw-semibold mt-4">Follow Us!</h5>
+                        <div class="social-links mt-2">
+                            <ul class="list-unstyled d-flex mt-3 gap-3">
+                                <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-light fs-5" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+                                <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="text-light fs-5" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a></li>
+                                <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="text-light fs-5" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a></li>
+                                <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-light fs-5" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="footer ft pt-4">
+        <div class="container">
+            <hr class="text-light m-0">
+            <p class="text-light text-center py-4">© 2024 All Rights Copyright Rapid Ride. Design & Developed By UIPARADOX</p>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

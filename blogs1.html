@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blogs</title>
+    <title>Blogs — Rapid Ride</title>
     <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <script src="bootstrap.bundle.js"></script>
     <style>
         .ft {
@@ -70,8 +71,8 @@
                     </li>
                 </ul>
                 <div class="d-flex ms-auto">
-                    <a class="btn btn-primary mt-1 px-4" href=""> Book Now <img class="ms-2" src="Vector.png"
-                            alt=""></a>
+                    <a class="btn btn-primary mt-1 px-4" href="booking.html" aria-label="Book a car now"> Book Now <img class="ms-2" src="Vector.png"
+                            alt="arrow icon"></a>
                 </div>
             </div>
 
@@ -90,13 +91,13 @@
     <section id="blogs">
         <div class="container">
             <div class="top">
-                <button type="button" class="btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
-                <button type="button" class="btn btn-outline-primary mt-5 px-5 rounded-3 ms-2">Latest</button>
-                <button type="button" class="btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
-                <button type="button" class="btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
-                <button type="button" class="btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
-                <button type="button" class="btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
-                <input type="search" class="btn s mt-5 rounded-2 ms-2" placeholder="Search Now" value="Search Now">
+                <button type="button" class="filter-btn btn btn-primary mt-5 px-3 rounded-3 ms-2">Recommended</button>
+                <button type="button" class="filter-btn btn btn-outline-primary mt-5 px-5 rounded-3 ms-2">Latest</button>
+                <button type="button" class="filter-btn btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Travel Tips</button>
+                <button type="button" class="filter-btn btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Car Reviews</button>
+                <button type="button" class="filter-btn btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">News</button>
+                <button type="button" class="filter-btn btn btn-outline-primary mt-5 px-3 rounded-3 ms-2">Guides</button>
+                <input type="search" id="blogSearch" class="btn s mt-5 rounded-2 ms-2" placeholder="Search Now" aria-label="Search blogs">
             </div>
         </div>
     </section>
@@ -235,24 +236,27 @@
                         tellus ipsum nunc dictum sed.
                         Nunc nam neque aliquam quis purus.</p>
                     <p class="text-light fw-semibold">Subscribe to our Newsletter</p>
-                    <input style="border: none;" class="fott rounded-2 py-1" type="email"
-                        placeholder="Your Email Address">
+                    <form class="newsletter-form d-flex gap-1">
+                        <input style="border: none;" class="fott rounded-2 py-1 flex-grow-1" type="email"
+                            placeholder="Your Email Address" aria-label="Newsletter email" required>
+                        <button type="submit" class="btn btn-light btn-sm">Go</button>
+                    </form>
                 </div>
                 <div class="col-lg-3">
                     <div class="footer-menu offset-md-2">
                         <h5 class="text-light fw-semibold mt-5  mb-4">Quick Links</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Home</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="rapid2.html">Home</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">About us</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="about.html">About us</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Blogs</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="blogs1.html">Blogs</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Contact us</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="contact.html">Contact us</a>
                             </li>
                         </ul>
                     </div>
@@ -262,18 +266,16 @@
                         <h5 class="text-light fw-semibold mt-5 mb-4">Information</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Rentals</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="rentals1.html">Rentals</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Booking
-                                    Form</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="booking.html">Booking Form</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Booking
-                                    Detail</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="booking.html">Booking Detail</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href="">Brand</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="about.html">Brand</a>
                             </li>
                         </ul>
                     </div>
@@ -283,16 +285,16 @@
                         <h5 class="text-light fw-semibold mt-5 mb-4">Contact Info</h5>
                         <ul class="menu-list list-unstyled text-light">
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/Vector (1).png" alt="">+923356620397</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="tel:+923356620397"><img
+                                        class="me-2" src="Footer/Vector (1).png" alt="phone icon">+923356620397</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/uil-map-marker.png" alt="">Main Street, New Jersy</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="#"><img
+                                        class="me-2" src="Footer/uil-map-marker.png" alt="location icon">Main Street, New Jersey</a>
                             </li>
                             <li class="menu-item mb-2">
-                                <a class="footer-link text-reset" style="text-decoration: none;" href=""><img
-                                        class="me-2" src="Footer/uil-envelope.png" alt="">awais@javaidgmail.com</a>
+                                <a class="footer-link text-reset" style="text-decoration: none;" href="mailto:awais@javaid.com"><img
+                                        class="me-2" src="Footer/uil-envelope.png" alt="email icon">awais@javaid.com</a>
                             </li>
 
                         </ul>
@@ -326,5 +328,7 @@
                 UIPARADOX</p>
         </div>
     </div>
+    <div id="toast-container"></div>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
